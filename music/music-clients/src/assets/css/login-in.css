@@ -1,0 +1,72 @@
+.login-logo {
+  /* 更换背景色为更柔和的绿色渐变，可根据喜好调整渐变颜色值 */
+  background: linear-gradient(120deg, #22c55e, #48d783);
+  height: 100vh;
+  width: 50vw;
+  min-width: 650px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* 让子元素支持3D变换，为图标倾斜做准备 */
+  transform-style: preserve-3d;
+}
+
+.login-logo .icon {
+  width: 6.5em;
+  height: 6.5em;
+  font-size: 6.5em;
+  color: #ffffff;
+  fill: currentColor;
+  overflow: hidden;
+  position: relative;
+  /* 让图标虚化，数值越大虚化越明显，可调整 */
+  filter: blur(1px);
+  /* 使图标在水平和垂直方向都有倾斜，角度可按需微调 */
+  transform: rotate(-30deg) skew(10deg, 5deg);
+  /* 给图标加个过渡，变化更平滑，可选 */
+  transition: all 0.3s ease;
+}
+
+.login {
+  position: absolute;
+  margin-left: 850px;
+  width: 300px;
+  height: 210px;
+  top: 130px;
+  padding: 30px 50px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.login .login-head {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.login .login-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+}
+
+.login .login-btn button {
+  display: block;
+  width: 50%;
+  background-color: #22c55e;
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  height: 40px;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.login .login-btn button:hover {
+  background-color: #1db954;
+}

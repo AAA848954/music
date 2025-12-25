@@ -1,0 +1,42 @@
+.upload {
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* 轻微阴影增强层次感 */
+  margin: 20px 0; /* 增加外部间距，避免紧贴其他元素 */
+}
+
+.upload .title {
+  height: 50px;
+  line-height: 50px;
+  padding-left: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333333; /* 深灰色标题，更柔和 */
+  border-bottom: 1px solid #f0f0f0; /* 底部浅灰分隔线 */
+}
+
+.upload hr {
+  width: 98%;
+  border: none;
+  border-top: 1px solid #f0f0f0; /* 浅灰水平线，替代默认线条 */
+  margin: 15px auto; /* 居中并增加上下间距 */
+}
+
+.upload .section {
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f9fafb; /* 浅灰背景，与外层白色区分 */
+  border-radius: 8px;
+  margin: 20px; /* 与外层保持间距 */
+  border: 2px dashed #e6f4ea; /* 绿色虚线边框，提示上传区域 */
+  transition: all 0.3s; /* 过渡动画 */
+}
+
+/* 增加hover效果，提示可交互 */
+.upload .section:hover {
+  border-color: #22c55e; /* hover时变为QQ音乐主色边框 */
+  background-color: #f0f9f2; /* 浅绿背景，增强反馈 */
+}

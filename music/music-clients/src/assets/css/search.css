@@ -1,0 +1,38 @@
+.search {
+  margin: auto;
+  margin-top: 90px; /* 保持原有间距 */
+  background-color: #ffffff; /* 保留白色背景 */
+  border-radius: 12px;
+  width: 900px;
+  position: relative;
+  /* 增加轻微阴影，贴近QQ音乐卡片风格 */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.searchList-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: stretch;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  margin-top: 20px;
+  font-size: 1.5rem;
+  color: #666666; /* 导航默认文字为中灰色 */
+}
+
+.searchList-nav span {
+  line-height: 50px;
+  cursor: pointer;
+  transition: color 0.2s; /* 增加颜色过渡 */
+}
+
+/* 鼠标悬停效果 */
+.searchList-nav span:hover {
+  color: #22c55e; /* 悬停时变为QQ音乐主色 */
+}
+
+.isActive {
+  font-weight: 600;
+  color: #22c55e; /* 激活状态文字为QQ音乐主色 */
+  border-bottom: 5px solid #22c55e; /* 激活下划线为QQ音乐主色 */
+}

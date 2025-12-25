@@ -1,0 +1,47 @@
+.scroll-top {
+  position: fixed;
+  width: 50px;
+  height: 30px;
+  right: 10px;
+  bottom: 80px;
+  padding-top: 20px;
+  text-align: center;
+  background-color: #ffffff; /* 保留白色背景 */
+  border-radius: 20%;
+  overflow: hidden;
+  /* 弱化阴影，更贴近QQ音乐轻量化风格 */
+  -webkit-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  -moz-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.scroll-top:hover:before {
+  top: 50%;
+}
+
+.scroll-top:hover .box-in {
+  visibility: hidden;
+}
+
+.scroll-top:before {
+  content: "回到顶部";
+  position: absolute;
+  font-weight: bold;
+  width: 30px;
+  top: -50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #22c55e; /* QQ音乐主色文字 */
+  font-size: 12px; /* 适配尺寸 */
+}
+
+.box-in {
+  visibility: visible;
+  display: inline-block;
+  height: 15px;
+  width: 15px;
+  /* 箭头改为QQ音乐主色 */
+  border: 1px solid #22c55e;
+  border-color: #22c55e transparent transparent #22c55e;
+  transform: rotate(45deg);
+}

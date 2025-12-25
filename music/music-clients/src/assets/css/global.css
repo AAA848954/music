@@ -1,0 +1,67 @@
+/* global.css */
+@import './var.css';
+
+/* 通用 Flex 布局工具类 */
+.flex {
+  display: flex;
+}
+.flex-row {
+  flex-direction: row;
+}
+.flex-column {
+  flex-direction: column;
+}
+.justify-start {
+  justify-content: flex-start;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.align-stretch {
+  align-items: stretch;
+}
+.align-center {
+  align-items: center;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.flex-nowrap {
+  flex-wrap: nowrap;
+}
+
+/* 图标通用样式 - 适配QQ音乐风格 */
+.icon {
+  width: 1.5em;
+  height: 1.5em;
+  font-size: 1.5em;
+  color: #999999; /* 默认灰色图标，贴近QQ音乐中性色 */
+  fill: currentColor;
+  overflow: hidden;
+  position: relative;
+  transition: color 0.2s ease; /* 增加过渡效果 */
+}
+
+/* 可自定义尺寸或颜色的图标（适配QQ音乐主色） */
+.icon-lg {
+  width: 2em;
+  height: 2em;
+  font-size: 2em;
+}
+.icon-white {
+  color: #ffffff; /* 白色图标 */
+}
+.icon-primary {
+  color: #22c55e; /* QQ音乐主色绿色，替代原蓝色 */
+}
+
+/* 通用 box-shadow - 更贴近QQ音乐的轻量化阴影 */
+.box-shadow {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  -webkit-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  -moz-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+

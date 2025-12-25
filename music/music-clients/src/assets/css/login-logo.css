@@ -1,0 +1,42 @@
+.login-logo {
+  /* 更换为蓝紫渐变背景，更具层次感 */
+  background: linear-gradient(135deg, #2aa3ef, #667eea);
+  height: 100vh;
+  width: 50vw;
+  min-width: 650px;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  /* 新增：让图标变换更自然 */
+  transform-style: preserve-3d;
+}
+
+.login-logo .icon {
+  width: 6.5em;
+  height: 6.5em;
+  font-size: 6.5em;
+  /* 调整为渐变颜色，与背景呼应 */
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  background-image: linear-gradient(45deg, #fff, #c3e0ff);
+  fill: currentColor;
+  overflow: hidden;
+  position: relative;
+  transform: rotate(-30deg);
+  /* 新增：图标阴影增强立体感 */
+  text-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  /* 新增：轻微动画让图标更灵动（可选） */
+  animation: floatIcon 4s infinite ease-in-out;
+}
+
+/* 图标浮动动画 */
+@keyframes floatIcon {
+  0% { transform: rotate(-30deg) translateY(0); }
+  50% { transform: rotate(-30deg) translateY(-8px); }
+  100% { transform: rotate(-30deg) translateY(0); }
+}

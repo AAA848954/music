@@ -1,0 +1,158 @@
+.play-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #333333; /* 稍浅的深灰色，更适合QQ音乐风格 */
+  z-index: 999;
+  transition: transform 0.3s ease;
+  transform: translateY(0);
+}
+
+/* 播放栏隐藏时，往下平移隐藏 */
+.play-bar.show {
+  transform: translateY(100%);
+}
+
+/* 播放栏控制按钮 - 独立于 .play-bar 外部 */
+.play-bar-toggle {
+  position: fixed;
+  left: 20px;
+  bottom: 65px; /* 播放栏上方一点 */
+  width: 36px;
+  height: 36px;
+  background-color: #31c27c; /* QQ音乐绿色 */
+  border-radius: 50%;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+  z-index: 1001;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+/* 箭头旋转 */
+.play-bar-toggle.turn {
+  transform: rotate(180deg);
+}
+
+.play-bar .kongjian {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  bottom: 0;
+  height: 60px;
+  width: 100%;
+  min-width: 1000px;
+  background-color: #333333; /* 稍浅的深灰色 */
+}
+
+.play-bar .kongjian .item {
+  position: relative;
+  width: 80px;
+  height: 50px;
+  line-height: 60px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.play-bar .kongjian .item .icon.active {
+  color: #31c27c !important; /* 绿色高亮 */
+}
+
+.play-bar .kongjian .item .volume {
+  position: absolute;
+  display: none;
+  height: 100px;
+  top: -110px;
+  right: 22px;
+}
+
+.play-bar .kongjian .item .show-volume {
+  display: block;
+}
+
+.play-bar .kongjian .item-img {
+  width: 60px;
+  height: 60px;
+}
+
+.play-bar .kongjian .item-img img {
+  width: 100%;
+}
+
+.play-bar .kongjian .playing-speed {
+  height: 50px;
+  width: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.play-bar .kongjian .playing-speed .current-time,
+.play-bar .kongjian .playing-speed .left-time {
+  width: 70px;
+  text-align: center;
+  font-size: 13px;
+  color: #ffffff; /* 白色文字 */
+  font-weight: 500;
+  position: relative;
+  top: -10px;
+}
+
+.play-bar .kongjian .playing-speed .progress-box {
+  flex: 1;
+}
+
+.play-bar .kongjian .playing-speed .progress-box .item-song-title {
+  display: flex;
+  justify-content: space-between;
+  height: 20px;
+  line-height: 10px;
+  color: #ffffff; /* 歌曲名白色 */
+}
+
+.play-bar .kongjian .playing-speed .progress-box .progress {
+  width: 100%;
+  background: #535353; /* 进度条背景深色 */
+  height: 6px;
+  position: relative;
+}
+
+.play-bar .kongjian .playing-speed .progress-box .progress .bg {
+  height: 100%;
+  position: relative;
+}
+
+.play-bar .kongjian .playing-speed .progress-box .progress .bg .cur-progress {
+  height: 100%;
+  background: #31c27c; /* 进度条绿色 */
+}
+
+.play-bar .kongjian .playing-speed .progress-box .progress .idot {
+  width: 16px;
+  height: 16px;
+  position: relative;
+  border-radius: 50%;
+  background-color: #31c27c; /* 进度点绿色 */
+  top: -11px;
+  vertical-align: middle;
+}
+
+/* 控制箭头旋转动画 */
+.turn {
+  transform: rotate(180deg);
+}
+
+.icon {
+  width: 1.2em;
+  height: 1.2em;
+  font-size: 1.2em;
+  color: #ffffff; /* 图标白色 */
+  fill: currentColor;
+  overflow: hidden;
+  position: relative;
+}
+

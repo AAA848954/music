@@ -1,0 +1,93 @@
+.song-list-album {
+  margin-top: 70px; /* 保留原有间距 */
+  padding-top: 150px;
+  background-color: #f5f7fa; /* 改为QQ音乐浅灰背景 */
+  position: relative;
+}
+
+.song-list-album::before {
+  content: "";
+  background-color: #22c55e; /* 改为QQ音乐主色绿色 */
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 220px; /* 保留原有高度 */
+  left: 0;
+  z-index: -1;
+}
+
+/* 歌单左侧 */
+.album-slide {
+  float: left;
+  width: 400px;
+}
+
+.album-slide .album-img {
+  position: relative;
+  display: inline-block;
+  height: 300px;
+  width: 300px;
+  top: -100px;
+  left: 50px;
+  border-radius: 10%;
+  overflow: hidden;
+  border: 5px solid #ffffff; /* 保留白色边框 */
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* 增加轻微阴影 */
+}
+
+.album-slide .album-img img {
+  width: 100%;
+}
+
+.album-slide .album-info {
+  color: #333333; /* 改为深灰色文字 */
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: -80px;
+  padding: 30px 40px 30px 60px;
+}
+
+.album-slide .album-info span {
+  color: #999999; /* 辅助文字浅灰色 */
+}
+
+/* 歌单内容 */
+.album-content {
+  margin-left: 300px;
+  padding: 40px 100px;
+}
+
+.album-content .album-title {
+  font-size: 30px;
+  font-weight: 600;
+  color: #333333; /* 标题深灰色 */
+}
+
+.album-content .album-score {
+  display: flex;
+  align-items: center;
+  margin: 50px;
+}
+
+.album-content .album-score > div {
+  margin-left: 100px;
+}
+
+.album-content .album-score > span {
+  font-size: 60px;
+  color: #22c55e; /* 评分数字用主色 */
+}
+
+.album-content .album-score h3 {
+  margin: 10px 0;
+  color: #333333;
+}
+
+.album-content .songs-body {
+  background-color: #ffffff; /* 保留白色背景 */
+  border-radius: 12px;
+  padding: 0 40px 50px 40px;
+  min-width: 700px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* 轻微阴影增强层次 */
+}

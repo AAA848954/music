@@ -1,0 +1,103 @@
+.content-list {
+  min-height: 500px;
+  padding: 0 20px;
+}
+
+.content-list .section-content {
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.content-item {
+  width: 18%;
+  margin: 20px 1%;
+  overflow: hidden;
+  border-radius: 8px; /* 略微增大圆角，更贴近QQ音乐卡片风格 */
+  position: relative;
+  transition: transform 0.2s; /* 增加轻微缩放过渡 */
+}
+
+/* 增加卡片hover效果 */
+.content-item:hover {
+  transform: translateY(-4px);
+}
+
+.content-item:hover .item-img {
+  transform: scale(1.1);
+}
+
+.content-item .item-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  margin: 10px 8px;
+  color: #333333; /* 内容名称深色 */
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.item-img {
+  width: 100%;
+  border-radius: 8px 8px 0 0; /* 顶部圆角与卡片统一 */
+  transition: all 0.4s ease;
+}
+
+.kuo,
+.mask {
+  width: 100%;
+  padding-bottom: 100%;
+  height: 0;
+  overflow: hidden;
+}
+
+.mask {
+  position: absolute;
+  top: 0;
+  background-color: rgba(0, 0, 0, 0.3); /* 调整遮罩透明度，更柔和 */
+  transition: all 0.3s ease-in-out;
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  border-radius: 8px 8px 0 0; /* 与图片圆角一致 */
+}
+
+.mask > .icon {
+  position: absolute;
+  top: 40%;
+  transform: translateY(10px); /* 初始位置略向下，hover时复位 */
+  transition: transform 0.3s ease;
+}
+
+.mask:hover {
+  opacity: 1;
+  cursor: pointer;
+}
+
+.mask:hover > .icon {
+  transform: translateY(0); /* hover时图标上移复位 */
+}
+
+.icon {
+  width: 2em;
+  height: 2em;
+  font-size: 2em;
+  color: #ffffff; /* 图标白色，更清晰 */
+  fill: currentColor;
+  overflow: hidden;
+  position: relative;
+  /* 增加播放图标特色样式（模拟QQ音乐播放按钮） */
+  transition: color 0.2s;
+}
+
+/* 播放图标hover时变色为QQ音乐主色 */
+.mask:hover .icon {
+  color: #22c55e;
+}

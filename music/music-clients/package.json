@@ -1,0 +1,44 @@
+{
+  "name": "music",
+  "version": "1.0.0",
+  "description": "music-website",
+  "author": "Yin-Hongwei",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint --ext .ts,.tsx,.js,.vue src",
+    "test": "jest"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "echarts": "^6.0.0",
+    "element-plus": "^2.3.4",
+    "pinia": "^2.3.1",
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.5",
+    "vuex": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.14",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "@vue/eslint-config-typescript": "^11.0.0",
+    "@vue/vue3-jest": "^29.2.6",
+    "eslint": "^8.0.0",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-n": "^16.6.2",
+    "eslint-plugin-promise": "^6.6.0",
+    "eslint-plugin-vue": "^9.0.0",
+    "jest": "^29.6.0",
+    "postcss-load-config": "^6.0.1",
+    "typescript": "^5.4.2",
+    "vite": "^5.2.0",
+    "vite-plugin-compression": "^0.5.1",
+    "vite-plugin-eslint": "^1.8.1",
+    "vite-plugin-html": "^3.2.2"
+  }
+}

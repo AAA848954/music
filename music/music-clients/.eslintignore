@@ -1,0 +1,5 @@
+/build/
+/config/
+/dist/
+src/assets/icons/iconfont*.js
+/test/unit/coverage/
